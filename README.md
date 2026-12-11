@@ -153,4 +153,7 @@ respective authors, and each keeps its own licence. The binaries in this reposit
 (not independently verified), except for `config.plist`, `CPUFriendDataProvider`, `USBPorts` and the SSDTs, which are
 specific to this laptop. Please get fresh upstream releases when you can.
 
+The original material here (this README and the laptop-specific configuration) is under the [MIT licence](LICENSE).
+Third-party binaries keep their own licences.
+
 Contributions and test reports from other XPS 15 7590 owners are welcome. Please open an issue with your macOS and BIOS version.
